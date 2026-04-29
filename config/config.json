@@ -1,0 +1,5 @@
+{
+  "threshold": 5,
+  "time_window": 120,
+  "whitelist": ["127.0.0.1"]
+}
